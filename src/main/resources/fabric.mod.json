@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "elytramace",
+	"version": "${version}",
+	"name": "Elytra Mace",
+	"description": "Auto elytra dive: swaps to chestplate and mace, hits the target, then re-equips the elytra.",
+	"authors": [
+		"Me"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.elytramace.ElytraMaceClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
